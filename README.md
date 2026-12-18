@@ -5,7 +5,7 @@
 Road Safety Innovation Challenge and Hackathon 2027 · Theme 3: Emergency Care that Saves Crash Victims
 Built by Devaagyh Dixit (solo), Class 8, City Montessori School, Gomti Nagar II (Cambridge), Lucknow
 
-**Live app:** https://devdeva-doitnow.github.io/snooze-patrol/app/ · **Repository:** https://github.com/DevDeva-DOITNOW/snooze-patrol
+**Live app:** https://devdeva-doitnow.github.io/Snooze-patrol/app/ · **Repository:** https://github.com/DevDeva-DOITNOW/Snooze-patrol
 
 ---
 
@@ -85,7 +85,7 @@ A diagram is in `docs/wiring.svg`. The full test log is in `docs/test-results.md
 
 The app uses **Web Bluetooth**, which only works on secure (HTTPS) pages in **Chrome on Android** (or desktop Chrome).
 
-1. Open the app at https://devdeva-doitnow.github.io/snooze-patrol/app/
+1. Open the app at https://devdeva-doitnow.github.io/Snooze-patrol/app/
 2. Tap **Connect glasses** and choose **Snooze Patrol** from the list.
 3. Allow location access when asked.
 4. Add at least one emergency contact.
