@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Snooze Patrol</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Snooze Patrol</h1>
+    <p class="tag">Wakes a dozing driver. Calls for help if they don't respond.</p>
+  </header>
+
+  <!-- Home screen -->
+  <main id="home">
+    <section class="card">
+      <h2>1. Glasses</h2>
+      <p>Status: <strong id="bt-status">Not connected</strong></p>
+      <button id="connect" class="primary">Connect glasses</button>
+      <p class="hint">Needs Chrome on Android with Bluetooth and Location turned on.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Location</h2>
+      <p id="gps-status">Waiting for location…</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Emergency contacts</h2>
+      <ul id="contact-list"></ul>
+      <form id="contact-form">
+        <input id="contact-name" placeholder="Name" required>
+        <input id="contact-phone" placeholder="Mobile number" inputmode="tel" required>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Test</h2>
+      <p class="hint">Starts the alert without the glasses, for testing.</p>
+      <button id="simulate">Simulate alert</button>
+    </section>
+  </main>
+
+  <!-- Alert screen: countdown -->
+  <section id="alert" class="overlay hidden" aria-live="assertive">
+    <h2>Wake up!</h2>
+    <p>Eyes closed too long. Blink fast 5 times to cancel.</p>
+    <div id="countdown">10</div>
+    <p>SOS will be prepared when this reaches 0.</p>
+    <button id="cancel" class="secondary">I'm awake – cancel</button>
+  </section>
+
+  <!-- SOS screen -->
+  <section id="sos" class="overlay hidden" aria-live="assertive">
+    <h2>Emergency</h2>
+    <a id="send-sms" class="big danger" href="#">Send SOS text</a>
+    <p id="sos-location" class="hint"></p>
+    <div class="row">
+      <a class="big" href="tel:112">Call 112</a>
+      <a class="big" href="tel:108">Call 108 Ambulance</a>
+    </div>
+    <a id="hospitals" class="big" href="#" target="_blank" rel="noopener">Nearest hospitals (map)</a>
+
+    <h3>First aid for whoever reaches the car</h3>
+    <ol class="triage">
+      <li>Make the scene safe: hazard lights on, stand away from traffic.</li>
+      <li>Call 112 or 108 if no one has yet. Give the location shown above.</li>
+      <li>Talk to the driver. Check if they respond and are breathing.</li>
+      <li>Do not move them unless there is fire or other danger.</li>
+      <li>Do not remove a helmet.</li>
+      <li>If there is heavy bleeding, press firmly on it with a clean cloth.</li>
+      <li>Keep them warm and still. Give nothing to eat or drink.</li>
+      <li>Stay with them until help arrives.</li>
+    </ol>
+    <p class="hint">Basic first-aid steps only. Follow the instructions of the emergency operator.</p>
+    <button id="close-sos" class="secondary">Close</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
